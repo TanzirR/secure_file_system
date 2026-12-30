@@ -1,6 +1,4 @@
-# SecureFileSystem
-
-SecureFileSystem is a file encryption and decryption app with:
+File system encryption and decryption with:
 - a FastAPI backend
 - a React frontend
 - AES-256-GCM file encryption
